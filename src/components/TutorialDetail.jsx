@@ -7,6 +7,7 @@ import AdditionTutorial from '../tutorials/AdditionTutorial'
 import MultiplicationTutorial from '../tutorials/MultiplicationTutorial'
 import GeometryTutorial from '../tutorials/GeometryTutorial'
 import FractionsTutorial from '../tutorials/FractionsTutorial'
+import MagicNecklaceTutorial from '../tutorials/MagicNecklaceTutorial'
 
 const { Title } = Typography
 
@@ -25,6 +26,8 @@ const TutorialDetail = () => {
         return <GeometryTutorial />
       case 'FractionsTutorial':
         return <FractionsTutorial />
+      case 'MagicNecklaceTutorial':
+        return <MagicNecklaceTutorial />
       default:
         return <div>教程未找到</div>
     }

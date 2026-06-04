@@ -34,5 +34,14 @@ export const tutorials = [
     color: '#f3e5f5',
     tags: ['分数', '进阶'],
     component: 'FractionsTutorial'
+  },
+  {
+    id: 'magic-necklace',
+    title: '规律王国的魔法项链',
+    description: '发现并创造图形或数字的排列规律，帮助小公主修复魔法项链',
+    icon: '💎',
+    color: '#ffeaa7',
+    tags: ['找规律', '进阶'],
+    component: 'MagicNecklaceTutorial'
   }
 ]
