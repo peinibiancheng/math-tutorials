@@ -34,5 +34,41 @@ export const tutorials = [
     color: '#f3e5f5',
     tags: ['分数', '进阶'],
     component: 'FractionsTutorial'
+  },
+  {
+    id: 'length',
+    title: '长度单位',
+    description: '认识厘米和米，学习单位之间的换算',
+    icon: '📏',
+    color: '#e6f7ff',
+    tags: ['度量', '基础'],
+    component: 'LengthUnitsTutorial'
+  },
+  {
+    id: 'division',
+    title: '表内除法',
+    description: '学习平均分、口诀求商和乘除法互逆',
+    icon: '➗',
+    color: '#fff7e6',
+    tags: ['算术', '进阶'],
+    component: 'DivisionTutorial'
+  },
+  {
+    id: 'combination',
+    title: '搭配问题',
+    description: '学习组合问题，计算不同物品的搭配方式',
+    icon: '👔',
+    color: '#f6ffed',
+    tags: ['组合', '进阶'],
+    component: 'CombinationTutorial'
+  },
+  {
+    id: 'observation',
+    title: '观察物体',
+    description: '学习从不同角度观察物体，掌握三视图知识',
+    icon: '👁️',
+    color: '#fff0f6',
+    tags: ['几何', '进阶'],
+    component: 'ObservationTutorial'
   }
 ]

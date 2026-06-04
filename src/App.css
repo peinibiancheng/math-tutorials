@@ -8,6 +8,9 @@
   justify-content: center;
   background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
   padding: 0 24px;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
 }
 
 .app-content {

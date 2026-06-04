@@ -7,6 +7,10 @@ import AdditionTutorial from '../tutorials/AdditionTutorial'
 import MultiplicationTutorial from '../tutorials/MultiplicationTutorial'
 import GeometryTutorial from '../tutorials/GeometryTutorial'
 import FractionsTutorial from '../tutorials/FractionsTutorial'
+import LengthUnitsTutorial from '../tutorials/LengthUnitsTutorial'
+import DivisionTutorial from '../tutorials/DivisionTutorial'
+import CombinationTutorial from '../tutorials/CombinationTutorial'
+import ObservationTutorial from '../tutorials/ObservationTutorial'
 
 const { Title } = Typography
 
@@ -25,6 +29,14 @@ const TutorialDetail = () => {
         return <GeometryTutorial />
       case 'FractionsTutorial':
         return <FractionsTutorial />
+      case 'LengthUnitsTutorial':
+        return <LengthUnitsTutorial />
+      case 'DivisionTutorial':
+        return <DivisionTutorial />
+      case 'CombinationTutorial':
+        return <CombinationTutorial />
+      case 'ObservationTutorial':
+        return <ObservationTutorial />
       default:
         return <div>教程未找到</div>
     }
@@ -52,7 +64,7 @@ const TutorialDetail = () => {
         onClick={() => navigate('/')}
         style={{ marginBottom: 16 }}
       >
-        返回首页
+        返回课程列表
       </Button>
       <Card>
         <Title level={2} style={{ marginBottom: 24 }}>{tutorial.title}</Title>
