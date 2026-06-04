@@ -11,6 +11,7 @@ import LengthUnitsTutorial from '../tutorials/LengthUnitsTutorial'
 import DivisionTutorial from '../tutorials/DivisionTutorial'
 import CombinationTutorial from '../tutorials/CombinationTutorial'
 import ObservationTutorial from '../tutorials/ObservationTutorial'
+import MagicNecklaceTutorial from '../tutorials/MagicNecklaceTutorial'
 
 const { Title } = Typography
 
@@ -37,6 +38,8 @@ const TutorialDetail = () => {
         return <CombinationTutorial />
       case 'ObservationTutorial':
         return <ObservationTutorial />
+      case 'MagicNecklaceTutorial':
+        return <MagicNecklaceTutorial />
       default:
         return <div>教程未找到</div>
     }
